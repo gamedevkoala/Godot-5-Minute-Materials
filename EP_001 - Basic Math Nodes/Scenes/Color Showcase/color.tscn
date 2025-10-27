@@ -1,0 +1,158 @@
+[gd_scene load_steps=4 format=3 uid="uid://qa2p0hv2cd87"]
+
+[ext_resource type="Script" uid="uid://cvw8qb8kioi36" path="res://EP_001 - Basic Math Nodes/Scenes/Color Showcase/color.gd" id="1_jkbbk"]
+[ext_resource type="Theme" uid="uid://b2qp0g55uvac8" path="res://(DO NOT DELETE) - Assets/Themes/ui_base_theme.tres" id="1_uo0w5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jkbbk"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[node name="Color" type="Node2D"]
+script = ExtResource("1_jkbbk")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="ColorRect" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Input" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Heading" type="Label" parent="CanvasLayer/Control/HBoxContainer/Input"]
+layout_mode = 2
+theme = ExtResource("1_uo0w5")
+theme_override_font_sizes/font_size = 128
+text = "Input"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Control/HBoxContainer/Input"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 0
+
+[node name="Sliders" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_uo0w5")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "
+RED - 1.0"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Red" type="HSlider" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+tooltip_text = "fghfghfg"
+theme = ExtResource("1_uo0w5")
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("1_uo0w5")
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "
+GREEN - 1.0"
+horizontal_alignment = 1
+
+[node name="Green" type="HSlider" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 6
+tooltip_text = "fghfghfg"
+theme = ExtResource("1_uo0w5")
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("1_uo0w5")
+theme_override_colors/font_color = Color(0.157763, 0.39144075, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "
+BLUE - 1.0"
+horizontal_alignment = 1
+
+[node name="Blue" type="HSlider" parent="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 6
+tooltip_text = "fghfghfg"
+theme = ExtResource("1_uo0w5")
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="Output" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Heading" type="Label" parent="CanvasLayer/Control/HBoxContainer/Output"]
+layout_mode = 2
+theme = ExtResource("1_uo0w5")
+theme_override_font_sizes/font_size = 128
+text = "Output"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Control/HBoxContainer/Output"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="Panel" type="Panel" parent="CanvasLayer/Control/HBoxContainer/Output/MarginContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jkbbk")
+
+[connection signal="value_changed" from="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer/Red" to="." method="_on_red_value_changed"]
+[connection signal="value_changed" from="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer/VBoxContainer2/Green" to="." method="_on_green_value_changed"]
+[connection signal="value_changed" from="CanvasLayer/Control/HBoxContainer/Input/MarginContainer/Sliders/VBoxContainer2/Blue" to="." method="_on_blue_value_changed"]

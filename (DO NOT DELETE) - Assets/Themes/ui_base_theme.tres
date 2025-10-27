@@ -1,0 +1,36 @@
+[gd_resource type="Theme" load_steps=5 format=3 uid="uid://b2qp0g55uvac8"]
+
+[ext_resource type="FontFile" uid="uid://bl53v3pegoywt" path="res://(DO NOT DELETE) - Assets/Fonts/LilitaOne-Regular.ttf" id="1_7if55"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hb563"]
+bg_color = Color(0.3372549, 0.61960787, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mdh65"]
+bg_color = Color(0.45902503, 0.68734324, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7if55"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+border_color = Color(0.3372549, 0.61960787, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 6
+
+[resource]
+HSlider/styles/grabber_area = SubResource("StyleBoxFlat_hb563")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_mdh65")
+HSlider/styles/slider = SubResource("StyleBoxFlat_7if55")
+Label/fonts/font = ExtResource("1_7if55")

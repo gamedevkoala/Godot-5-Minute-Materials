@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://buudtla3g01ed"]
+
+[ext_resource type="Shader" uid="uid://dawie1mjmeqxu" path="res://EP_001 - Basic Math Nodes/Shader/new_shader.tres" id="1_qohl5"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_qohl5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_djm8m"]
+render_priority = 0
+shader = ExtResource("1_qohl5")
+shader_parameter/U = 0.0
+shader_parameter/V = 0.0
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Cube" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_qohl5")
+surface_material_override/0 = SubResource("ShaderMaterial_djm8m")
+metadata/_edit_group_ = true
